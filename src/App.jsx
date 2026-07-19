@@ -1,5 +1,6 @@
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
+import { SobreMi } from './components/SobreMi'
 import { ProyectoClubs } from './components/ProyectoClubs'
 import { ProductosRelevantes } from './components/ProductosRelevantes'
 import { Contacto } from './components/Contacto'
@@ -10,6 +11,7 @@ function App() {
     <div className="min-h-screen bg-zinc-950 text-white">
       <Navbar />
       <Hero />
+      <SobreMi />
       <ProyectoClubs />
       <ProductosRelevantes />
       <Contacto />

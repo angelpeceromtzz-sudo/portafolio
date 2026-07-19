@@ -23,6 +23,9 @@ export function Navbar() {
         </a>
 
         <div className="hidden sm:flex items-center gap-8">
+          <a href="#sobre-mi" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
+            Sobre mí
+          </a>
           <a href="#producto" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
             Producto
           </a>

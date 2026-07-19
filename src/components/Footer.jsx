@@ -9,20 +9,20 @@ export function Footer() {
         </p>
         <div className="flex items-center gap-6">
           <a
-            href="https://github.com/angelpeceromtzz-sudo"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
-          >
-            GitHub
-          </a>
-          <a
-            href="https://www.linkedin.com/in/%C3%A1ngel-pecero-mart%C3%ADnez-197680385"
+           href="https://www.linkedin.com/in/%C3%A1ngel-pecero-mart%C3%ADnez-197680385"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
           >
             LinkedIn
+          </a>
+          <a
+           href="https://github.com/angelpeceromtzz-sudo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
+          >
+            GitHub
           </a>
           <a
             href="mailto:angel.pecero10@gmail.com"
