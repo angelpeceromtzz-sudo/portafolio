@@ -45,6 +45,8 @@ const areasInteres = [
   'Sistemas escalables',
   'Experiencia de usuario',
   'Código limpio',
+  'Modelos de lenguaje (LLM)',
+  'Ciberseguridad',
 ]
 
 const aprendiendo = [
