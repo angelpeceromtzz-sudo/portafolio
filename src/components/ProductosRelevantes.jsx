@@ -12,7 +12,7 @@ const trabajos = [
 
   {
     nombre: 'Huella de Carbono',
-    descripcion: 'Interfaz funcional con lógica matematica.',
+    descripcion: 'Interfaz funcional con lógica matemática.',
     tecnologias: ['Html5', 'CSS', 'JavaScript'],
     enlace: 'https://huella-carbono-rho.vercel.app/',
     imagen: huellaCarbono,
@@ -23,13 +23,13 @@ export function ProductosRelevantes() {
   return (
     <section id="otros-trabajos" className="bg-zinc-950">
       <div className="max-w-6xl mx-auto px-6 py-24">
-        <p className="text-sm text-zinc-500 font-medium tracking-wide uppercase mb-4">
+        <p className="eyebrow font-mono text-zinc-500 mb-4">
           Otros trabajos
         </p>
-        <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-4">
+        <h2 className="section-title font-fraunces text-white mb-4">
           Proyectos que he construido
         </h2>
-        <p className="text-zinc-500 max-w-xl mb-16">
+        <p className="body-copy--sm text-zinc-500 mb-16">
           Ejercicios y aplicaciones que refuerzan las bases técnicas detrás de productos como Clubs UNID.
         </p>
 
@@ -41,10 +41,10 @@ export function ProductosRelevantes() {
             >
               <div className="flex items-center justify-between mb-2">
                 <div className="flex items-center gap-3">
-                  <span className="text-xs text-zinc-600 font-mono">
+                  <span className="counter font-mono text-zinc-600">
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="text-white font-semibold">{trabajo.nombre}</h3>
+                  <h3 className="card-title font-fraunces text-white">{trabajo.nombre}</h3>
                 </div>
                 {trabajo.enlace && (
                   <a
@@ -76,14 +76,14 @@ export function ProductosRelevantes() {
                 </a>
               )}
 
-              <p className="text-sm text-zinc-500 leading-relaxed sm:ml-8 mb-4">
+              <p className="card-copy text-zinc-500 sm:ml-8 mb-4">
                 {trabajo.descripcion}
               </p>
               <div className="flex flex-wrap gap-2 sm:ml-8">
                 {trabajo.tecnologias.map((tech) => (
                   <span
                     key={tech}
-                    className="px-2.5 py-1 text-[11px] font-medium text-zinc-400 bg-zinc-800 rounded-md"
+                    className="tag font-hanken px-2.5 py-1 text-zinc-400 bg-zinc-800 rounded-md"
                   >
                     {tech}
                   </span>

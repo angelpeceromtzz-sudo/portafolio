@@ -18,28 +18,28 @@ export function Navbar() {
       }`}
     >
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#inicio" className="text-sm font-semibold tracking-tight text-white">
+        <a href="#inicio" className="brand text-white">
           Ángel Pecero
         </a>
 
         <div className="hidden sm:flex items-center gap-8">
-          <a href="#sobre-mi" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
+          <a href="#sobre-mi" className="font-hanken text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
             Sobre mí
           </a>
-          <a href="#producto" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
+          <a href="#producto" className="font-hanken text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
             Producto
           </a>
-          <a href="#otros-trabajos" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
+          <a href="#otros-trabajos" className="font-hanken text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
             Otros trabajos
           </a>
-          <a href="#contacto" className="text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
+          <a href="#contacto" className="font-hanken text-[13px] text-zinc-400 hover:text-white transition-colors duration-200">
             Contacto
           </a>
         </div>
 
         <a
           href="mailto:angel.pecero10@gmail.com"
-          className="hidden sm:inline-flex text-[13px] font-medium text-zinc-950 bg-white px-4 py-2 rounded-full hover:bg-zinc-200 transition-colors duration-200"
+          className="hidden sm:inline-flex font-hanken text-[13px] font-bold text-zinc-950 bg-white px-4 py-2 rounded-full hover:bg-zinc-200 transition-colors duration-200"
         >
           Hablemos
         </a>
