@@ -14,21 +14,21 @@ export function Hero() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 pt-32 pb-20 w-full">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           <div className="max-w-xl">
-            <h1 className="animate-fade-up text-[clamp(2.5rem,6vw,5rem)] font-bold leading-[1.05] tracking-tight text-white mb-8">
+            <h1 className="display-title font-fraunces animate-fade-up text-white mb-8">
               Construyo productos de{' '}
               <span className="text-zinc-400">software</span>{' '}
               que resuelven problemas{' '}
               <span className="text-zinc-400">reales</span>.
             </h1>
 
-            <p className="animate-fade-up animate-delay-2 text-lg sm:text-xl text-zinc-500 leading-relaxed max-w-xl mb-12">
-              Actualmente desarrollo Clubs UNID, una plataforma para digitalizar la gestión de clubes estudiantiles.
+            <p className="body-copy--sm animate-fade-up animate-delay-2 text-zinc-500 mb-12">
+              Actualmente lidero Clubs UNID como fundador y tech lead: defino la visión, guío la arquitectura y desarrollo funcionalidades clave para conectar a estudiantes con clubes y actividades.
             </p>
 
             <div className="animate-fade-up animate-delay-3 flex flex-col sm:flex-row gap-4">
               <a
                 href="#producto"
-                className="inline-flex items-center justify-center gap-2 h-11 px-6 bg-white text-zinc-950 text-sm font-semibold rounded-full hover:bg-zinc-200 transition-colors duration-200"
+                className="inline-flex items-center justify-center gap-2 h-11 px-6 bg-white text-zinc-950 font-hanken text-sm font-bold rounded-full hover:bg-zinc-200 transition-colors duration-200"
               >
                 Ver mi producto principal
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -37,7 +37,7 @@ export function Hero() {
               </a>
               <a
                 href="#contacto"
-                className="inline-flex items-center justify-center gap-2 h-11 px-6 border border-zinc-800 text-zinc-400 text-sm font-medium rounded-full hover:border-zinc-600 hover:text-white transition-colors duration-200"
+                className="inline-flex items-center justify-center gap-2 h-11 px-6 border border-zinc-800 text-zinc-400 font-hanken text-sm font-semibold rounded-full hover:border-zinc-600 hover:text-white transition-colors duration-200"
               >
                 Contactar
               </a>
@@ -53,11 +53,11 @@ export function Hero() {
                 className="relative w-full h-auto aspect-[3/4] object-cover object-top rounded-2xl border border-zinc-800/80"
               />
             </div>
-            <h2 className="font-sans text-xl sm:text-2xl font-semibold text-white tracking-tight text-center lg:text-right">
+            <h2 className="portrait-name font-fraunces text-white text-center lg:text-right">
               Ángel Antonio Pecero Martínez
             </h2>
-            <p className="font-sans text-sm text-zinc-500 font-medium tracking-wide uppercase text-center lg:text-right">
-              Estudiante de Ingenieria en Software y Sist.
+            <p className="meta-label font-mono text-zinc-500 text-center lg:text-right">
+              Estudiante de Ingeniería en Software y Sistemas
             </p>
           </div>
         </div>
