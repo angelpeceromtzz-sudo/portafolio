@@ -1,19 +1,21 @@
 export function ScreenshotCarousel({ screenshots, indiceActual, setIndiceActual, siguiente, anterior, onImageClick }) {
   return (
     <div className="rounded-3xl border border-zinc-800 bg-zinc-900/60 overflow-hidden shadow-2xl mb-4">
-      <div className="relative overflow-hidden aspect-[16/9] group">
+      <div className="relative overflow-hidden aspect-[16/9] max-[600px]:aspect-[370/724] group">
         <div
           className="flex h-full transition-transform duration-700 ease-in-out"
           style={{ transform: `translateX(-${indiceActual * 100}%)` }}
         >
           {screenshots.map((shot, i) => (
-            <img
-              key={i}
-              src={shot.src}
-              alt={shot.alt}
-              className="w-full h-full flex-shrink-0 object-contain cursor-[zoom-in] opacity-75 hover:opacity-100 hover:scale-[1.03] transition-all duration-300"
-              onClick={() => onImageClick(i)}
-            />
+            <picture key={i} className="block w-full h-full flex-shrink-0">
+              <source media="(max-width: 600px)" srcSet={shot.mobile} />
+              <img
+                src={shot.src}
+                alt={shot.alt}
+                className="w-full h-full object-contain cursor-[zoom-in] opacity-75 hover:opacity-100 hover:scale-[1.03] transition-all duration-300"
+                onClick={() => onImageClick(i)}
+              />
+            </picture>
           ))}
         </div>
 

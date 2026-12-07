@@ -9,10 +9,10 @@ export function EstadoProyecto() {
             </svg>
           </div>
           <div>
-            <h3 className="text-white font-semibold text-lg mb-2">Estado del proyecto</h3>
-            <p className="text-zinc-400 leading-relaxed">
-              En fase de desarrollo activo. Arquitectura definida, diseño de interfaz y flujos principales
-              establecidos. El equipo continúa iterando sobre las funcionalidades core de la plataforma.
+            <h3 className="card-title font-fraunces text-white mb-2">Estado del proyecto</h3>
+            <p className="body-copy text-zinc-400">
+              Publicada en clubsunid.com.mx, con oferta universitaria, páginas por campus y portal
+              estudiantil. El equipo continúa iterando sobre las funcionalidades clave de la plataforma.
             </p>
           </div>
         </div>

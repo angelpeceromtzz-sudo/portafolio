@@ -4,13 +4,18 @@ import { ScreenshotCarousel } from "./ScreenshotCarousel";
 import { Lightbox } from "./Lightbox";
 import { EstadisticasGrid } from "./EstadisticasGrid";
 import { FuncionalidadesGrid } from "./FuncionalidadesGrid";
+import { RolMetodo } from "./RolMetodo";
 import { ProblemaSolucion } from "./ProblemaSolucion";
 import { StackTecnologico } from "./StackTecnologico";
 import { EstadoProyecto } from "./EstadoProyecto";
-import capturaHero from "../assets/capturaHero.png";
-import capturaCatalogo from "../assets/capturaCatalogo.png";
-import capturaConvocatorias from "../assets/capturaConvocatorias.png";
-import capturaAdmin from "../assets/capturaAdmin.png";
+import capturaHero from "../assets/capturaHero.jpg";
+import capturaCatalogo from "../assets/capturaCatalogo.jpg";
+import capturaConvocatorias from "../assets/capturaConvocatorias.jpg";
+import capturaAdmin from "../assets/capturaAdmin.jpg";
+import capturaHeroMovil from "../assets/capturaHero-mobile.png";
+import capturaCatalogoMovil from "../assets/capturaCatalogo-mobile.png";
+import capturaConvocatoriasMovil from "../assets/capturaConvocatorias-mobile.png";
+import capturaAdminMovil from "../assets/capturaAdmin-mobile.png";
 
 const estadisticas = [
   { valor: '4', etiqueta: 'Roles de usuario' },
@@ -21,28 +26,48 @@ const estadisticas = [
 
 const funcionalidades = [
   {
-    titulo: 'Postulación inteligente',
-    descripcion: 'Los alumnos postulan hasta a 3 clubes y dan seguimiento a su proceso de selección.',
+    titulo: 'Descubrir y postularse',
+    descripcion: 'Los alumnos exploran clubes y actividades por campus y envían su interés desde un solo lugar.',
   },
   {
-    titulo: 'Gestión autónoma',
-    descripcion: 'Presidentes de clubes administran convocatorias, evaluaciones y asistencia sin depender de soporte técnico.',
+    titulo: 'Seguimiento del proceso',
+    descripcion: 'Cada estudiante sigue convocatorias y oportunidades de ingreso hasta la decisión final.',
   },
   {
-    titulo: 'Visibilidad institucional',
-    descripcion: 'Rectoría obtiene dashboards con estadísticas de ocupación, participación y rendimiento de cada club.',
+    titulo: 'Gestión de clubes',
+    descripcion: 'Los presidentes administran convocatorias, evaluaciones y asistencia sin depender de soporte técnico.',
   },
   {
-    titulo: 'Autenticación segura',
-    descripcion: 'Acceso mediante Microsoft Entra ID con el correo universitario. Sin registros manuales ni contraseñas adicionales.',
+    titulo: 'Consulta institucional',
+    descripcion: 'Rectoría consulta estadísticas de participación y rendimiento de cada club.',
+  },
+  {
+    titulo: 'Acceso institucional',
+    descripcion: 'Autenticación con Microsoft Entra ID y correo universitario, sin registros manuales.',
   },
 ]
 
 const screenshots = [
-  { src: capturaHero, alt: "Landing de bienvenida a Clubs UNID" },
-  { src: capturaCatalogo, alt: "Catálogo de clubes disponibles" },
-  { src: capturaConvocatorias, alt: "Panel de convocatorias del presidente" },
-  { src: capturaAdmin, alt: "Panel de administración de clubes" },
+  {
+    src: capturaHero,
+    mobile: capturaHeroMovil,
+    alt: "Inicio real de Clubs UNID",
+  },
+  {
+    src: capturaCatalogo,
+    mobile: capturaCatalogoMovil,
+    alt: "Oferta universitaria InterUNID",
+  },
+  {
+    src: capturaConvocatorias,
+    mobile: capturaConvocatoriasMovil,
+    alt: "Página del Campus Campeche",
+  },
+  {
+    src: capturaAdmin,
+    mobile: capturaAdminMovil,
+    alt: "Portal estudiantil del Campus Campeche",
+  },
 ];
 
 const stack = ['React', 'Tailwind CSS', 'Vite', 'MSAL', 'Node.js', 'Express.js', 'PostgreSQL'];
@@ -74,15 +99,15 @@ export function ProyectoClubs() {
 
       <div className="max-w-6xl mx-auto px-6">
         <div className="pt-24 pb-12">
-          <p className="text-sm text-zinc-500 font-medium tracking-wide uppercase mb-4">
+          <p className="eyebrow font-mono text-zinc-500 mb-4">
             Producto principal
           </p>
-          <h2 className="text-[clamp(2rem,5vw,3.5rem)] font-bold tracking-tight text-white leading-tight">
+          <h2 className="journey-title font-fraunces text-white">
             Clubs UNID
           </h2>
-          <p className="mt-4 text-lg text-zinc-400 max-w-2xl leading-relaxed">
-            Plataforma web para gestionar el ecosistema de clubes estudiantiles de una institución educativa.
-            Automatiza postulaciones, administración y seguimiento, todo en un solo lugar.
+          <p className="body-copy--sm text-zinc-400 mt-4">
+            Plataforma web multi-campus para explorar clubes y actividades, recibir postulaciones y
+            acompañar el proceso de selección. Incluye herramientas de gestión para clubes y consulta institucional.
           </p>
         </div>
 
@@ -99,8 +124,8 @@ export function ProyectoClubs() {
 
         <div className="flex justify-center mb-16">
           <a
-            href="https://clubes-unid.vercel.app/"
-            className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 hover:bg-zinc-200 transition"
+            href="https://clubsunid.com.mx/"
+            className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-hanken text-sm font-bold text-zinc-950 hover:bg-zinc-200 transition"
           >
             Ver proyecto en vivo
             <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -111,6 +136,7 @@ export function ProyectoClubs() {
 
         <ProblemaSolucion />
         <FuncionalidadesGrid funcionalidades={funcionalidades} />
+        <RolMetodo />
         <EstadoProyecto />
         <StackTecnologico tecnologias={stack} />
       </div>

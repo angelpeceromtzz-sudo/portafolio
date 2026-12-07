@@ -109,15 +109,18 @@ export function Lightbox({ screenshots, isOpen, indiceActual, setIndiceActual, s
         onTouchMove={onTouchMove}
         onTouchEnd={onTouchEnd}
       >
-        <img
-          src={screenshots[indiceActual].src}
-          alt={screenshots[indiceActual].alt}
-          className="max-w-full max-h-full object-contain select-none cursor-[zoom-out]"
-          draggable={false}
-          onClick={cerrar}
-          onDoubleClick={onDoubleClick}
-          style={{ transform: `scale(${scale})`, transition: "transform 0.2s ease-out" }}
-        />
+        <picture className="contents">
+          <source media="(max-width: 600px)" srcSet={screenshots[indiceActual].mobile} />
+          <img
+            src={screenshots[indiceActual].src}
+            alt={screenshots[indiceActual].alt}
+            className="max-w-full max-h-full object-contain select-none cursor-[zoom-out]"
+            draggable={false}
+            onClick={cerrar}
+            onDoubleClick={onDoubleClick}
+            style={{ transform: `scale(${scale})`, transition: "transform 0.2s ease-out" }}
+          />
+        </picture>
       </div>
 
       <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2">
@@ -133,7 +136,7 @@ export function Lightbox({ screenshots, isOpen, indiceActual, setIndiceActual, s
         ))}
       </div>
 
-      <div className="absolute bottom-14 sm:bottom-16 left-1/2 -translate-x-1/2 text-white/50 text-xs font-medium">
+      <div className="absolute bottom-14 sm:bottom-16 left-1/2 -translate-x-1/2 counter font-mono text-white/50">
         {indiceActual + 1} / {screenshots.length}
       </div>
     </div>
