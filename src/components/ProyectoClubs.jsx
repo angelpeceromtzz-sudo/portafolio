@@ -42,8 +42,8 @@ const funcionalidades = [
     descripcion: 'Rectoría consulta estadísticas de participación y rendimiento de cada club.',
   },
   {
-    titulo: 'Acceso institucional',
-    descripcion: 'Autenticación con Microsoft Entra ID y correo universitario, sin registros manuales.',
+    titulo: 'Acceso con código OTP',
+    descripcion: 'Ingreso con un código OTP enviado al correo universitario, sin contraseñas ni registros manuales.',
   },
 ]
 
@@ -70,7 +70,7 @@ const screenshots = [
   },
 ];
 
-const stack = ['React', 'Tailwind CSS', 'Vite', 'MSAL', 'Node.js', 'Express.js', 'PostgreSQL'];
+const stack = ['React', 'Tailwind CSS', 'Vite', 'OTP', 'Node.js', 'Express.js', 'PostgreSQL'];
 
 export function ProyectoClubs() {
   const carousel = useCarousel(screenshots.length, 5000);

@@ -29,7 +29,7 @@ export function ProblemaSolucion() {
             </p>
             <p className="body-copy">
               No es un formulario disfrazado. Es una plataforma diseñada para el flujo real de
-              una universidad, con roles predefinidos y autenticación institucional.
+              una universidad, con roles predefinidos y acceso mediante código OTP.
             </p>
           </div>
         </div>

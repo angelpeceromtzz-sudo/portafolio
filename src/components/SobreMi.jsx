@@ -4,7 +4,7 @@ const hardSkills = [
   'Modelado de Bases de Datos Relacionales',
   'Diseño de Interfaces Responsivas',
   'Dirección técnica y arquitectura',
-  'Autenticación y Autorización (JWT / Entra ID)',
+  'Autenticación JWT y acceso con código OTP',
   'Liderazgo de producto (Product Owner)',
   'Scrum: backlog, sprints y revisiones',
   'Trabajo con agentes de IA',
