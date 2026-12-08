@@ -25,6 +25,14 @@ export function Footer() {
             GitHub
           </a>
           <a
+            href="https://landing-clubsunid.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ui-note text-zinc-600 hover:text-zinc-400 transition-colors"
+          >
+            Equipo
+          </a>
+          <a
             href="mailto:angel.pecero10@gmail.com"
             className="ui-note text-zinc-600 hover:text-zinc-400 transition-colors"
           >

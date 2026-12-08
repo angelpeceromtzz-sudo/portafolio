@@ -57,6 +57,20 @@ export function RolMetodo() {
           </div>
         ))}
       </div>
+
+      <div className="mt-8">
+        <a
+          href="https://landing-clubsunid.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 rounded-full border border-zinc-800 px-5 py-2.5 font-hanken text-sm font-semibold text-zinc-300 hover:border-zinc-600 hover:text-white transition-colors duration-200"
+        >
+          Conocer al equipo de Clubs UNID
+          <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M17 7H8M17 7v9" />
+          </svg>
+        </a>
+      </div>
     </div>
   )
 }
